@@ -1,0 +1,5 @@
+Y HUB Game Engine Mobile Preview 0.1
+
+This starter project is provided for learning, prototyping and modification.
+You may modify and redistribute this starter code. Third-party libraries loaded
+at runtime (including Three.js) remain subject to their own licenses.
